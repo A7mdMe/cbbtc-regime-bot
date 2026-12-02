@@ -1,5 +1,9 @@
 # cbBTC Regime Bot
 
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/A7mdMe/cbbtc-regime-bot/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/A7mdMe/cbbtc-regime-bot/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
+
 A deterministic, long-only paper trading bot for the Make.fun cbBTC race. It consumes newline-delimited `agent-fun/bars-replay/v1` messages and answers each batch with orders. It runs on Node 22 without installing dependencies.
 
 ```sh
